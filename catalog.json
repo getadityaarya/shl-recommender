@@ -1,0 +1,572 @@
+[
+  {
+    "name": "Occupational Personality Questionnaire (OPQ32)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "description": "Measures 32 personality characteristics relevant to work performance. Provides detailed insight into how candidates prefer to work, interact with others, and manage tasks and emotions. Widely used for selection and development.",
+    "job_levels": ["Manager", "Director", "Executive", "Professional Individual Contributor", "Mid-Professional", "Graduate"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Italian", "Portuguese", "Chinese Simplified", "Japanese", "Korean", "Arabic", "Russian", "Polish", "Turkish", "Swedish", "Norwegian", "Danish", "Finnish", "Latin American Spanish", "Portuguese (Brazil)", "French (Canada)"]
+  },
+  {
+    "name": "OPQ32r",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/opq32r/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "description": "Revised version of the OPQ32, measuring personality and behavioral preferences relevant to the workplace. Suitable for a broad range of roles and seniority levels. Ideal for stakeholder-facing and leadership positions.",
+    "job_levels": ["Manager", "Director", "Executive", "Professional Individual Contributor", "Mid-Professional", "Graduate", "Entry-Level"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Italian", "Portuguese", "Chinese Simplified", "Japanese", "Korean", "Arabic", "Russian", "Polish", "Turkish", "Swedish"]
+  },
+  {
+    "name": "Motivational Questionnaire (MQ)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/motivational-questionnaire-mq/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "description": "Assesses what motivates and energizes candidates at work, covering 18 motivational dimensions. Helps predict job satisfaction, engagement, and likelihood of staying. Useful for all professional levels.",
+    "job_levels": ["Manager", "Director", "Executive", "Professional Individual Contributor", "Mid-Professional", "Graduate"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Italian", "Portuguese", "Chinese Simplified", "Japanese"]
+  },
+  {
+    "name": "Verify - Numerical Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-numerical-ability/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "description": "Measures the ability to interpret and draw conclusions from numerical data such as graphs, charts, and statistics. Assesses numerical reasoning at a professional level. Used extensively for graduate, professional, and managerial selection.",
+    "job_levels": ["Graduate", "Manager", "Professional Individual Contributor", "Mid-Professional", "Director", "Executive"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Italian", "Portuguese", "Chinese Simplified", "Japanese", "Korean", "Arabic", "Russian", "Polish", "Turkish", "Swedish", "Norwegian", "Danish"]
+  },
+  {
+    "name": "Verify - Verbal Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-verbal-ability/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "description": "Measures the ability to evaluate logic of arguments or evaluate information presented in written passages. Used for roles requiring strong communication and analytical reading skills.",
+    "job_levels": ["Graduate", "Manager", "Professional Individual Contributor", "Mid-Professional", "Director", "Executive"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Italian", "Portuguese", "Chinese Simplified", "Japanese", "Korean", "Arabic", "Russian", "Polish", "Turkish"]
+  },
+  {
+    "name": "Verify - Inductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-inductive-reasoning/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "description": "Measures ability to identify patterns and logical rules in diagrams and figures. Assesses general abstract thinking and problem-solving. Often used for technology and analytical roles.",
+    "job_levels": ["Graduate", "Manager", "Professional Individual Contributor", "Mid-Professional"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Italian", "Portuguese", "Chinese Simplified", "Japanese"]
+  },
+  {
+    "name": "Verify - Deductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-deductive-reasoning/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "description": "Measures ability to draw logical conclusions from a set of premises or rules. Particularly relevant for roles requiring structured thinking and decision making.",
+    "job_levels": ["Graduate", "Manager", "Professional Individual Contributor", "Mid-Professional"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Italian"]
+  },
+  {
+    "name": "Verify - Checking",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-checking/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "description": "Measures the ability to quickly and accurately check names, codes, and numbers. Suitable for clerical and administrative roles requiring attention to detail.",
+    "job_levels": ["Entry-Level", "Mid-Professional", "General Population"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch"]
+  },
+  {
+    "name": "Verify - Working with Numbers",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-working-with-numbers/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "description": "Measures the ability to perform basic arithmetic and number operations. Suitable for clerical, retail, and frontline roles where numerical accuracy matters.",
+    "job_levels": ["Entry-Level", "General Population", "Supervisor"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Arabic", "Chinese Simplified"]
+  },
+  {
+    "name": "Verify - Working with Information",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-working-with-information/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "description": "Measures a candidate's ability to process information presented in table formats. Assesses information handling and data interpretation at an operational level.",
+    "job_levels": ["Entry-Level", "General Population", "Mid-Professional"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Italian", "Arabic", "Chinese Simplified", "Greek"]
+  },
+  {
+    "name": "Verify Interactive - Deductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-interactive-deductive-reasoning/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "description": "Mobile-first, gamified deductive reasoning assessment. Measures logical thinking via engaging interactive scenarios. Modern alternative to traditional ability tests suitable for graduate and professional populations.",
+    "job_levels": ["Graduate", "Professional Individual Contributor", "Mid-Professional", "Manager"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish"]
+  },
+  {
+    "name": "General Ability Test",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/general-ability-test/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "description": "Broad measure of general cognitive ability including verbal, numerical, and abstract reasoning. Useful as a screening instrument across a variety of job levels and types.",
+    "job_levels": ["Entry-Level", "General Population", "Supervisor", "Mid-Professional"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Situational Judgement Test (SJT) - General",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/situational-judgment-test/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B"],
+    "description": "Measures judgment and decision-making in work-related scenarios. Candidates choose the most and least effective response to realistic situations. Useful for volume hiring and graduate selection.",
+    "job_levels": ["Entry-Level", "Graduate", "Mid-Professional", "General Population"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch"]
+  },
+  {
+    "name": "Customer Service Skills",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/customer-service-skills/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B", "K"],
+    "description": "Evaluates abilities and knowledge relevant to customer service roles, including managing difficult customers, communication, and problem resolution.",
+    "job_levels": ["Entry-Level", "General Population", "Supervisor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Call Center Simulation",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/call-center-simulation/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S"],
+    "description": "Job simulation designed for call center and contact center roles. Assesses multitasking, customer handling, data entry accuracy, and following procedures under realistic conditions.",
+    "job_levels": ["Entry-Level", "General Population"],
+    "languages": ["English (USA)", "English International", "French (Canada)", "Latin American Spanish"]
+  },
+  {
+    "name": "Workplace English (Reading)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/workplace-english-reading/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Assesses ability to read and comprehend written English in a workplace context. Suitable for roles where English literacy is essential but not at a native level.",
+    "job_levels": ["Entry-Level", "General Population", "Mid-Professional"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Java (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/java-new/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Multi-choice test assessing Java programming knowledge including object-oriented principles, data structures, exception handling, Java APIs, and best practices. Suitable for developers at mid and professional levels.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/java-8-new/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Multi-choice test measuring knowledge of Java 8 features including Streams, Lambda expressions, Optional, and the Date/Time API. Targeted at mid-level to professional Java developers.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Python (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/python-new/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Tests knowledge of Python programming language including syntax, data structures, libraries, object-oriented programming, and common frameworks. Suitable for software developers.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "JavaScript (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/javascript-new/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Evaluates knowledge of JavaScript including ES6+, DOM manipulation, async programming, closures, and front-end frameworks fundamentals. For front-end and full-stack developers.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sql-new/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Measures knowledge of SQL including SELECT queries, JOINs, aggregations, subqueries, and database design principles. Suitable for developers, analysts, and data professionals.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "C++ (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/c-plus-plus-new/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Tests knowledge of C++ including memory management, object-oriented programming, STL, templates, and modern C++ standards. For software engineers in systems or embedded domains.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "C# (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/c-sharp-new/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Assesses C# programming skills including .NET framework, LINQ, async/await, object-oriented design, and common design patterns.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": ".NET Framework (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/dot-net-framework-new/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Tests knowledge of the .NET Framework including ASP.NET, WPF, Entity Framework, and common application patterns used in enterprise software development.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Spring (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/spring-new/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Evaluates knowledge of Spring core, AOP, IoC container, and transactions. Aimed at Java developers using Spring Framework for enterprise application development.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Manual Testing (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/manual-testing-new/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Measures knowledge of the software testing life cycle, testing tools and techniques, test case design, and report generation. For QA and software testing professionals.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Agile Software Development",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/agile-software-development/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Tests understanding of Agile principles, Scrum, Kanban, sprint planning, and collaborative development practices. Suitable for developers, project managers, and product owners.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor", "Manager"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Technology Professional 8.0 - Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/technology-professional-8-0-short-form/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "P"],
+    "description": "Combines cognitive and personality measures for technology professionals. Covers verbal, numerical reasoning, and relevant personality traits for IT roles. Short form optimized for candidate experience.",
+    "job_levels": ["Professional Individual Contributor", "Mid-Professional", "Manager"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Graduate 7.0 - Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/graduate-7-0-short-form/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "P"],
+    "description": "Designed for graduate-level roles; combines cognitive ability (verbal and numerical reasoning) with personality assessment. Short form ideal for high-volume graduate recruitment.",
+    "job_levels": ["Graduate", "Entry-Level"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch"]
+  },
+  {
+    "name": "Managerial & Professional Learning Agility",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/managerial-and-professional-learning-agility/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "P"],
+    "description": "Assesses learning agility and adaptability in managers and professionals. Evaluates how quickly individuals pick up new skills and adapt to changing environments.",
+    "job_levels": ["Manager", "Director", "Executive", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Sales Representative Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sales-representative-solution/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B", "P"],
+    "description": "Comprehensive assessment for sales representative roles evaluating personality traits relevant to sales, situational judgment, and behavioral tendencies. Predicts sales performance and customer relationship skills.",
+    "job_levels": ["Entry-Level", "Mid-Professional"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Entry Level Sales Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/entry-level-sales-solution/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B", "P"],
+    "description": "Designed for entry-level sales positions. Evaluates core competencies needed in early-career sales roles including persuasiveness, resilience, customer orientation, and basic sales acumen.",
+    "job_levels": ["Entry-Level", "General Population"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Supervisory Skills Questionnaire",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/supervisory-skills-questionnaire/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "description": "Assesses knowledge and skills needed for effective supervision, including delegation, performance management, conflict resolution, and team motivation.",
+    "job_levels": ["Supervisor", "Front Line Manager"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Management & Leadership Report (OPQ32)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/management-and-leadership-report-opq32/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "description": "Uses OPQ32 data to produce a report focused on managerial and leadership competencies. Covers 8 management dimensions and provides narrative guidance for development.",
+    "job_levels": ["Manager", "Director", "Executive", "Front Line Manager"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch"]
+  },
+  {
+    "name": "Universal Competency Framework (UCF) Behavioral Interview Guide",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/universal-competency-framework-ucf-behavioral-interview-guide/",
+    "remote_testing": false,
+    "adaptive_irt": false,
+    "test_types": ["C"],
+    "description": "Structured behavioral interview guide based on the UCF. Provides interviewers with tailored questions and scoring frameworks for competency-based interviews.",
+    "job_levels": ["Manager", "Director", "Executive", "Professional Individual Contributor", "Mid-Professional", "Graduate"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Numerical Reasoning - Graduate/Professional",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-numerical-ability/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "description": "Graduate and professional-level numerical reasoning test measuring ability to interpret statistical data, graphs, and tables to make business decisions.",
+    "job_levels": ["Graduate", "Professional Individual Contributor", "Manager", "Mid-Professional"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Portuguese", "Chinese Simplified", "Japanese"]
+  },
+  {
+    "name": "Verify G+ (Numerical)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-g-plus-numerical/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "description": "Adaptive numerical reasoning test measuring the ability to work with graphs, charts, and numerical data. High-fidelity measure of quantitative reasoning for professional and managerial selection.",
+    "job_levels": ["Graduate", "Manager", "Director", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Portuguese (Brazil)"]
+  },
+  {
+    "name": "Verify G+ (Verbal)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-g-plus-verbal/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "description": "Adaptive verbal reasoning test measuring the ability to evaluate logical arguments from written passages. High-fidelity measure for professional and managerial selection.",
+    "job_levels": ["Graduate", "Manager", "Director", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch"]
+  },
+  {
+    "name": "Coding Simulation - Java",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/coding-simulation-java/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S"],
+    "description": "Hands-on coding simulation where candidates write actual Java code to solve real-world programming problems. Tests practical coding ability beyond knowledge questionnaires.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Coding Simulation - Python",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/coding-simulation-python/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S"],
+    "description": "Practical coding simulation requiring candidates to write Python code solutions. Assesses real-world Python development skills including data handling and algorithmic thinking.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Coding Simulation - JavaScript",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/coding-simulation-javascript/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S"],
+    "description": "Hands-on JavaScript coding assessment where candidates solve web development problems. Evaluates practical front-end and JavaScript skills.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Coding Simulation - SQL",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/coding-simulation-sql/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S"],
+    "description": "Practical SQL simulation where candidates write queries against a real database schema. Evaluates ability to retrieve, manipulate, and analyze data using SQL.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Automata Fix - Coding Simulation",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-fix/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S"],
+    "description": "Debugging-focused coding simulation where candidates fix broken code. Evaluates debugging skills, code comprehension, and systematic problem-solving.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor", "Entry-Level"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "SHL Verify Ability Test Report",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-ability-test-report-man-and-prof/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "description": "Computer-generated report providing a candidate's scores across Verify ability tests with norm group comparisons. Useful for structured feedback and selection decisions.",
+    "job_levels": ["Professional Individual Contributor", "Director", "Executive", "Manager", "Mid-Professional"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Italian", "Portuguese", "Chinese Traditional", "Chinese Simplified", "Japanese", "Korean", "Arabic", "Russian", "Polish", "Turkish", "Swedish", "Norwegian", "Danish", "Finnish"]
+  },
+  {
+    "name": "Bank Administrative Assistant - Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/bank-administrative-assistant-short-form/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "K"],
+    "description": "Short-form assessment for banking administrative support roles. Combines cognitive ability and role-specific knowledge relevant to financial administration tasks.",
+    "job_levels": ["Entry-Level", "Mid-Professional"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Contact Center Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/contact-center-solution/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B", "P", "S"],
+    "description": "Comprehensive assessment battery for contact center roles covering behavioral, personality, and simulation components. Evaluates customer orientation, problem-solving, and multi-channel handling.",
+    "job_levels": ["Entry-Level", "General Population"],
+    "languages": ["English (USA)", "English International", "French (Canada)", "Latin American Spanish"]
+  },
+  {
+    "name": "Retail Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/retail-solution/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B", "P"],
+    "description": "Designed for frontline retail positions. Evaluates customer service orientation, reliability, integrity, and teamwork relevant to retail environments.",
+    "job_levels": ["Entry-Level", "General Population", "Supervisor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Universal Competency Report (OPQ32)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/universal-competency-report-opq32/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P", "C"],
+    "description": "Comprehensive personality-based competency report using OPQ32 scores mapped to the Universal Competency Framework. Provides insight across 20 UCF competencies.",
+    "job_levels": ["Manager", "Director", "Executive", "Professional Individual Contributor", "Mid-Professional"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch", "Italian"]
+  },
+  {
+    "name": "Team Impact Report",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/team-impact-report/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "description": "Group-level report based on OPQ32 data showing how a team's combined personality profile affects team dynamics, strengths, and potential risks.",
+    "job_levels": ["Manager", "Director", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "SHL 360 Feedback",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/shl-360/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["D"],
+    "description": "Multi-rater 360-degree feedback tool measuring performance against competencies from the perspectives of managers, peers, direct reports, and self. Used for leadership development.",
+    "job_levels": ["Manager", "Director", "Executive", "Front Line Manager"],
+    "languages": ["English (USA)", "English International", "French", "German", "Spanish", "Dutch"]
+  },
+  {
+    "name": "Graduate 7.1 (International)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/graduate-7-1-solution/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "P"],
+    "description": "Updated graduate solution combining cognitive ability (including Verify Interactive) and personality assessment. Designed for international graduate recruitment programs.",
+    "job_levels": ["Graduate", "Entry-Level"],
+    "languages": ["English International", "French", "German", "Spanish", "Dutch", "Italian", "Portuguese"]
+  },
+  {
+    "name": "Professional + 7.1 (International)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/professional-7-1-solution/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "P"],
+    "description": "For non-managerial professional roles. Includes Verify Interactive deductive reasoning and personality. Designed for international professional selection.",
+    "job_levels": ["Professional Individual Contributor", "Mid-Professional"],
+    "languages": ["English International", "French", "German", "Spanish", "Dutch"]
+  },
+  {
+    "name": "Workplace Personality Inventory (WPI)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/workplace-personality-inventory/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "description": "Personality questionnaire measuring work-relevant personality traits. Covers conscientiousness, agreeableness, openness, and resilience. Used for volume hiring and general population assessment.",
+    "job_levels": ["Entry-Level", "General Population", "Supervisor", "Mid-Professional"],
+    "languages": ["English (USA)", "English International", "Spanish", "French", "Chinese Simplified"]
+  },
+  {
+    "name": "Dependability & Safety Instrument",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/dependability-and-safety-instrument/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "description": "Assesses dependability, integrity, and safety-oriented attitudes. Particularly useful for manufacturing, construction, transportation, and safety-critical environments.",
+    "job_levels": ["Entry-Level", "General Population", "Supervisor"],
+    "languages": ["English (USA)", "English International", "Spanish"]
+  },
+  {
+    "name": "Financial Professional - Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/financial-professional-short-form/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "P"],
+    "description": "Short-form solution for financial sector professional roles. Combines numerical reasoning and personality to predict success in finance, accounting, and risk management positions.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Data Entry Simulation",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/data-entry-simulation/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S"],
+    "description": "Realistic simulation of data entry tasks measuring typing speed, accuracy, and ability to transfer information between formats. For clerical and administrative roles.",
+    "job_levels": ["Entry-Level", "General Population"],
+    "languages": ["English (USA)", "English International"]
+  },
+  {
+    "name": "Healthcare Professional - Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/healthcare-professional-short-form/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "P"],
+    "description": "Short-form selection battery for healthcare professional roles. Evaluates cognitive ability and personality traits relevant to clinical and patient-facing positions.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "English International"]
+  }
+]
