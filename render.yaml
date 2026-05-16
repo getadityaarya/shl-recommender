@@ -9,4 +9,6 @@ services:
         sync: false   # Set this in the Render dashboard
       - key: CATALOG_PATH
         value: catalog.json
+      - key: PYTHON_VERSION
+        value: 3.12.7
     healthCheckPath: /health
