@@ -30,7 +30,7 @@ from retriever import CatalogRetriever, TEST_TYPE_LABELS
 # Configuration
 # ---------------------------------------------------------------------------
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
-MODEL_NAME = "gemini-1.5-flash"  # Fast, free tier, within 30s timeout
+MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")  # Fast, free tier, within 30s timeout
 
 
 def _configure_gemini():
