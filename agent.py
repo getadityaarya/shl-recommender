@@ -15,9 +15,12 @@ Design decisions:
 """
 
 import json
+import logging
 import os
 import re
 from typing import Optional
+
+logger = logging.getLogger("shl-agent")
 
 import google.generativeai as genai
 
@@ -152,7 +155,7 @@ class SHLAgent:
             text = re.sub(r"^```(?:json)?\s*", "", text)
             text = re.sub(r"\s*```$", "", text)
             return json.loads(text)
-        except json.JSONDecodeError as e:
+        except json.JSONDecodeError:
             # Fallback: extract JSON from response
             match = re.search(r"\{.*\}", response.text, re.DOTALL)
             if match:
@@ -160,6 +163,7 @@ class SHLAgent:
                     return json.loads(match.group())
                 except Exception:
                     pass
+            logger.warning("Could not parse LLM JSON: %s", response.text[:300])
             return {
                 "intent": "clarify",
                 "missing_info": [],
@@ -168,11 +172,12 @@ class SHLAgent:
                 "ready_to_recommend": False,
             }
         except Exception as e:
+            logger.exception("Gemini API call failed: %s", str(e))
             return {
                 "intent": "refuse",
                 "missing_info": [],
                 "extracted": {},
-                "reply": f"I encountered an error. Please try again.",
+                "reply": f"[DEBUG] LLM error: {str(e)}",
                 "ready_to_recommend": False,
             }
 
